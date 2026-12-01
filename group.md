@@ -24,7 +24,10 @@ comments: false
 	</li>
 	
     <br>
-    <li> ZHU Jianghan, <i>Research Engineer</i> @SMU. (03.2026-Present)
+    <li> LI Yundeng, <i>Research Engineer</i> @SMU. (12.2026-Present)
+	</li>
+	
+	<li> ZHU Jianghan, <i>Research Engineer</i> @SMU. (03.2026-Present)
 	</li>
 	
 	<li> ZHAO Yuxin, <i>Research Engineer</i> @SMU. (04.2026-Present)
@@ -49,11 +52,13 @@ comments: false
 	
 	
     <br>
-    <li> LI Yuanshu (Jilin University, SMU funded), <i>Visiting Student</i> @SMU. (03.2026-Present)
+	<li> LI Yuanshu (Jilin University, SMU funded), <i>Visiting Student</i> @SMU. (03.2026-Present)
 	</li>
 	<li> JING Mohan (Tsinghua University, SMU funded), <i>Visiting Student</i> @SMU. (09.2026-Present)
 	</li>
-    
+
+	<li> YIN Hao (Southwest Jiaotong University, CSC funded), <i>Visiting Student</i> @SMU. (10.2026-Present)
+	</li>
     <li> YUAN Haofeng (Tsinghua University, CSC funded), <i>Visiting Student</i> @SMU. (08.2025-08.2026)
 	</li>
 	<li> MA Zeyuan (SCUT, CSC funded), <i>Visiting Student</i> @SMU. (08.2025-05.2026) ---> <i>Associate Professor</i> @SCNU
