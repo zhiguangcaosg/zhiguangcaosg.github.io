@@ -39,6 +39,9 @@ image: banner1.png
 
 <h3 style="margin-bottom:-8px;padding-top:20px;">News</h3> <br>
 
+<li>	    
+12.2026: three papers on AI4Opt got accepted at AAAI'27. 
+</li>
 
 <li>	    
 11.2026: three papers on AI4Opt got accepted at SIGKDD'27. 
