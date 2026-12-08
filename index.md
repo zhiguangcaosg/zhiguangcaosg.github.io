@@ -6,7 +6,7 @@ image: banner1.png
 ---
 <h3 style="margin-bottom:0px;padding-top:20px;color:#FF0000">Hiring!!!</h3> <br>
 
-<p align="justify">I am looking for visiting PhD/Master students, who will work on AI for Optimization, and will be paid by my side.  Drop me an email if you are interested! </p>
+<p align="justify">I am looking for self-funded visiting PhD/Master students (including CSC/home university funded, etc.), who will work on AI for Optimization.  Drop me an email if you are interested! </p>
 <br />
 
 
