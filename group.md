@@ -59,6 +59,8 @@ comments: false
 
 	<li> YIN Hao (Southwest Jiaotong University, CSC funded), <i>Visiting Student</i> @SMU. (10.2026-Present)
 	</li>
+	<li> XU Zhenxing (National University of Defense Technology, CSC funded), <i>Visiting Student</i> @SMU. (10.2026-Present)
+	</li>
     <li> YUAN Haofeng (Tsinghua University, CSC funded), <i>Visiting Student</i> @SMU. (08.2025-08.2026)
 	</li>
 	<li> MA Zeyuan (SCUT, CSC funded), <i>Visiting Student</i> @SMU. (08.2025-05.2026) ---> <i>Associate Professor</i> @SCNU
