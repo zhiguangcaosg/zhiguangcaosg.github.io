@@ -47,6 +47,8 @@ comments: false
 
 	<li> <b>Workshop Organizing Committee</b>: 
 		<ul>
+		<li> Co-Chair, Collective Intelligence for Robot Teams: From Multimodal Perception to Resilient Coordination, ICME, 2027.
+	    </li>
 		<li> Co-Chair, The First International Workshop on Learning-assisted Algorithm Design, IJCAI, 2026.
 	    </li>
 		<li> Co-Chair, Collaborative and Trustworthy AI (CTAI) Workshop, SMU, 2026.
