@@ -91,6 +91,9 @@ comments: false
  
 	<ul>
     
+	<li> <i>Evolution of Expert-Level Combinatorial Optimization Solvers- Driven by Multi-Agent Collaboration.</i> 2nd China Computer Federation Conference on Evolutionary Computation, China, 12.2026.
+	</li>
+	
 	<li> <i>Learning to Solve Vehicle Routing Problems on Graphs.</i> AAAI Workshop (GCLR), Singapore, 01.2026.
 	</li>
 	
